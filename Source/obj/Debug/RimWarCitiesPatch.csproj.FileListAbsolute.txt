@@ -1,0 +1,9 @@
+C:\Users\zvere\OneDrive\Desktop\RimWar_Cities_Evo\1.6\Assemblies\RimWarCitiesPatch.dll
+C:\Users\zvere\OneDrive\Desktop\RimWar_Cities_Evo\1.6\Assemblies\RimWarCitiesPatch.pdb
+C:\Users\zvere\OneDrive\Desktop\RimWar_Cities_Evo\Source\obj\Debug\RimWarCitiesPatch.csproj.AssemblyReference.cache
+C:\Users\zvere\OneDrive\Desktop\RimWar_Cities_Evo\Source\obj\Debug\RimWarCitiesPatch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zvere\OneDrive\Desktop\RimWar_Cities_Evo\Source\obj\Debug\RimWarCitiesPatch.AssemblyInfoInputs.cache
+C:\Users\zvere\OneDrive\Desktop\RimWar_Cities_Evo\Source\obj\Debug\RimWarCitiesPatch.AssemblyInfo.cs
+C:\Users\zvere\OneDrive\Desktop\RimWar_Cities_Evo\Source\obj\Debug\RimWarCitiesPatch.csproj.CoreCompileInputs.cache
+C:\Users\zvere\OneDrive\Desktop\RimWar_Cities_Evo\Source\obj\Debug\RimWarCitiesPatch.dll
+C:\Users\zvere\OneDrive\Desktop\RimWar_Cities_Evo\Source\obj\Debug\RimWarCitiesPatch.pdb

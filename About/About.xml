@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>RimWar + RimCities: Tactical Evolution</name>
+    <author>Командор</author>
+    <packageId>Commander.RimWarCitiesPatch</packageId>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+        </li>
+        <li>
+            <packageId>Torann.RimWar</packageId>
+            <displayName>Rim War</displayName>
+        </li>
+        <li>
+            <packageId>Cabbage.RimCities</packageId>
+            <displayName>RimCities</displayName>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>Ludeon.RimWorld</li>
+        <li>brrainz.harmony</li>
+        <li>Torann.RimWar</li>
+        <li>Cabbage.RimCities</li>
+    </loadAfter>
+    <description>
+Мод динамически управляет масштабами баз в зависимости от их силы (очков RimWar).
+
+Тактическая доктрина:
+- Форпост (0 – 1 199 очков): Стандартная база. Деревянно-каменные коробки, полигон для техники.
+- Город (1 200 – 3 499 очков): Средний класс. Асфальт, склады, турели. 
+- Цитадель (3 500+ очков): Промышленный узел, закатанный в бетон. Требует штурма с тяжелым вооружением.
+    </description>
+</ModMetaData>
